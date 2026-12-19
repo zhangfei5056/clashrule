@@ -1583,7 +1583,7 @@ function main(config) {
 
   var globalAutoGroup = {
 
-    "name": "自动选择",
+    "name": "全局自动",
 
     "type": "url-test",
 
@@ -1632,7 +1632,7 @@ function main(config) {
     "type": "select",
 
     "proxies":
-      ["自动选择", "全部节点"].concat(availableRegions).concat([
+      ["全局自动", "全部节点"].concat(availableRegions).concat([
 
         "国内直连"
 
@@ -1666,7 +1666,7 @@ function main(config) {
       "type": "select",
 
       "proxies":
-        ["自动选择", "全部节点"].concat(availableRegions).concat([
+        ["全局自动", "全部节点"].concat(availableRegions).concat([
 
           "国内直连"
 
