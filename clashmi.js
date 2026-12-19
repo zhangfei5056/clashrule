@@ -1578,36 +1578,7 @@ function main(config) {
 
 
   // ================================================================
-  // 27. 全局自动选择（所有节点测速选最快）
-  // ================================================================
-
-  var globalAutoGroup = {
-
-    "name": "全局自动",
-
-    "type": "url-test",
-
-    "proxies": proxyNames.slice(),
-
-    "url": "https://www.gstatic.com/generate_204",
-
-    "interval": 300,
-
-    "timeout": 5000,
-
-    "tolerance": 50,
-
-    "lazy": true,
-
-    "max-failed-times": 3,
-
-    "expected-status": 204
-
-  };
-
-
-  // ================================================================
-  // 28. 全部节点（手动选择）
+  // 27. 全部节点（手动选择）
   // ================================================================
 
   var allNodesGroup = {
@@ -1622,7 +1593,7 @@ function main(config) {
 
 
   // ================================================================
-  // 29. One-click Proxy
+  // 28. One-click Proxy
   // ================================================================
 
   var mainSelector = {
@@ -1632,7 +1603,7 @@ function main(config) {
     "type": "select",
 
     "proxies":
-      ["全局自动", "全部节点"].concat(availableRegions).concat([
+      ["自动选择", "全部节点"].concat(availableRegions).concat([
 
         "国内直连"
 
@@ -1654,7 +1625,7 @@ function main(config) {
 
 
   // ================================================================
-  // 30. Service groups
+  // 29. Service groups
   // ================================================================
 
   function createBusinessGroup(name) {
@@ -1666,7 +1637,7 @@ function main(config) {
       "type": "select",
 
       "proxies":
-        ["全局自动", "全部节点"].concat(availableRegions).concat([
+        ["自动选择", "全部节点"].concat(availableRegions).concat([
 
           "国内直连"
 
@@ -1822,8 +1793,6 @@ function main(config) {
       ])
 
       .concat([
-
-        globalAutoGroup,
 
         allNodesGroup
 
